@@ -37,9 +37,9 @@
             tools: ["Git", "GitHub", "GitHub Actions", "IntelliJ", "VS Code"]
         },
         projects: [
-            { name: "AI Code Review System", status: "in progress", stack: ["Java", "Spring Boot", "LLM"] },
+            { name: "ACQAS(Automated code quality analysis)", status: "built", stack: ["Java", "Spring Boot", "LLM"] },
             { name: "Integrated Map Application", status: "built", stack: ["HTML", "CSS", "Spring Boot", "SQLite"] },
-            { name: "Automated CI/CD Pipeline", status: "built", stack: ["GitHub Actions", "Java"] },
+            { name: "Quizz Apllication with Automated CI/CD Pipeline", status: "built", stack: ["GitHub Actions", "Java"] },
             { name: "House Price Prediction", status: "built", stack: ["Python", "Scikit-learn", "Pandas"] }
         ],
         education: [
