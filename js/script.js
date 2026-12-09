@@ -34,13 +34,15 @@
             frontend: ["React.js", "HTML", "CSS", "Bootstrap"],
             backend: ["Spring Boot"],
             databases: ["MySQL", "PostgreSQL", "SQLite"],
-            tools: ["Git", "GitHub", "GitHub Actions", "IntelliJ", "VS Code"]
+            tools: ["Git", "GitHub", "GitHub Actions", "IntelliJ", "VS Code"],
+            testing:["Postman(api testing)"]
         },
         projects: [
             { name: "ACQAS(Automated code quality analysis)", status: "built", stack: ["Java", "Spring Boot", "LLM"] },
             { name: "Integrated Map Application", status: "built", stack: ["HTML", "CSS", "Spring Boot", "SQLite"] },
             { name: "Quizz Apllication with Automated CI/CD Pipeline", status: "built", stack: ["GitHub Actions", "Java"] },
-            { name: "House Price Prediction", status: "built", stack: ["Python", "Scikit-learn", "Pandas"] }
+            { name: "House Price Prediction", status: "built", stack: ["Python", "Scikit-learn", "Pandas"]},
+            {name: "Car Rental System",status: "built", stack: ["Java", "Spring Boot", "SQLite","Postman"]}
         ],
         education: [
             { school: "Jagran Lakecity University", degree: "B.Tech, Computer Science", years: "2023-2027", cgpa: 7.25 },
